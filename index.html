@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CurveBreaker — Beat the Forgetting Curve</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">CB</div>
+        <div>
+          <div class="logo-text">CurveBreaker</div>
+          <div class="logo-sub">beat the forgetting curve</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-item active">
+          <span class="nav-dot teal"></span> Dashboard
+        </a>
+        <a href="study.html" class="nav-item">
+          <span class="nav-dot purple"></span> Study Session
+        </a>
+        <a href="due.html" class="nav-item">
+          <span class="nav-dot amber"></span> Due Today
+        </a>
+        <a href="progress.html" class="nav-item">
+          <span class="nav-dot coral"></span> Progress
+        </a>
+        <a href="topics.html" class="nav-item">
+          <span class="nav-dot blue"></span> Topics
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-row">
+          <div class="avatar">S</div>
+          <div>
+            <div class="user-name">Saish</div>
+            <div class="user-streak">🔥 14 day streak</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main" id="page-content">
+
+      <!-- Dashboard Page -->
+      <div id="page-dashboard">
+        <div class="page-header">
+          <div class="page-title">Good morning, Saish</div>
+          <div class="page-sub">You have 6 cards due for review today</div>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="stat-label">Cards Reviewed</div>
+            <div class="stat-value">248</div>
+            <div class="stat-delta up">+12 this week</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Avg Retention</div>
+            <div class="stat-value">73%</div>
+            <div class="stat-delta up">+4% vs last week</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Due Today</div>
+            <div class="stat-value">6</div>
+            <div class="stat-delta warn">3 overdue</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Topics Active</div>
+            <div class="stat-value">5</div>
+            <div class="stat-delta up">ARM, Biology +3</div>
+          </div>
+        </div>
+
+        <!-- Two column layout -->
+        <div class="two-col">
+          <!-- Due for review -->
+          <div class="card">
+            <div class="card-title">Due for Review</div>
+            <div class="due-item">
+              <span class="due-badge badge-now">Now</span>
+              <span class="due-topic">ARM pipeline stages</span>
+              <span class="due-meta">R = 41%</span>
+            </div>
+            <div class="due-item">
+              <span class="due-badge badge-now">Now</span>
+              <span class="due-topic">Enzyme active site</span>
+              <span class="due-meta">R = 38%</span>
+            </div>
+            <div class="due-item">
+              <span class="due-badge badge-soon">2h</span>
+              <span class="due-topic">mRNA vaccine mechanism</span>
+              <span class="due-meta">R = 55%</span>
+            </div>
+            <div class="due-item">
+              <span class="due-badge badge-soon">4h</span>
+              <span class="due-topic">Load-store architecture</span>
+              <span class="due-meta">R = 62%</span>
+            </div>
+            <div class="due-item">
+              <span class="due-badge badge-ok">Tomorrow</span>
+              <span class="due-topic">Biosensor types</span>
+              <span class="due-meta">R = 78%</span>
+            </div>
+          </div>
+
+          <!-- Retention by topic -->
+          <div class="card">
+            <div class="card-title">Retention by Topic</div>
+            <div class="retention-bar-wrap">
+              <div class="ret-label-row"><span class="ret-label">ARM Architecture</span><span class="ret-pct">81%</span></div>
+              <div class="ret-bar-bg"><div class="ret-bar-fill" style="width:81%;background:#1D9E75;"></div></div>
+            </div>
+            <div class="retention-bar-wrap">
+              <div class="ret-label-row"><span class="ret-label">Biology for Engineers</span><span class="ret-pct">67%</span></div>
+              <div class="ret-bar-bg"><div class="ret-bar-fill" style="width:67%;background:#EF9F27;"></div></div>
+            </div>
+            <div class="retention-bar-wrap">
+              <div class="ret-label-row"><span class="ret-label">Biochemistry</span><span class="ret-pct">54%</span></div>
+              <div class="ret-bar-bg"><div class="ret-bar-fill" style="width:54%;background:#D85A30;"></div></div>
+            </div>
+            <div class="retention-bar-wrap">
+              <div class="ret-label-row"><span class="ret-label">mRNA Vaccines</span><span class="ret-pct">72%</span></div>
+              <div class="ret-bar-bg"><div class="ret-bar-fill" style="width:72%;background:#1D9E75;"></div></div>
+            </div>
+            <div class="retention-bar-wrap">
+              <div class="ret-label-row"><span class="ret-label">Biosensors</span><span class="ret-pct">45%</span></div>
+              <div class="ret-bar-bg"><div class="ret-bar-fill" style="width:45%;background:#D85A30;"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Second row -->
+        <div class="two-col">
+          <!-- Quick study -->
+          <div class="card">
+            <div class="card-title">Quick Study — ARM Pipeline Stages</div>
+            <div class="session-prompt">
+              Explain in your own words: what happens during the <strong>decode stage</strong> of the ARM pipeline?
+            </div>
+            <div class="session-label">Your explanation (voice or text)</div>
+            <textarea class="session-input" placeholder="Type your explanation here, or tap the mic to speak..."></textarea>
+            <div class="btn-row">
+              <button class="btn btn-voice" id="voice-btn">🎙 Voice</button>
+              <button class="btn btn-primary" onclick="window.location.href='study.html'">Submit for AI feedback →</button>
+            </div>
+            <div id="feedback-box" class="feedback-box" style="display:none;"></div>
+          </div>
+
+          <!-- Activity + Curve -->
+          <div class="card">
+            <div class="card-title">Study Activity — Last 5 Weeks</div>
+            <div class="heatmap-row" id="heatmap"></div>
+
+            <div style="margin-top: 20px;">
+              <div class="card-subtitle">Forgetting curve — ARM pipeline</div>
+              <svg class="curve-svg" viewBox="0 0 300 90" xmlns="http://www.w3.org/2000/svg">
+                <text x="4" y="10" font-size="9" fill="#888">without review</text>
+                <text x="4" y="85" font-size="9" fill="#1D9E75">with spaced repetition</text>
+                <!-- Forgetting curve (no review) -->
+                <path d="M10,14 C40,18 70,36 100,54 C130,66 160,72 190,74 C220,76 260,77 295,78"
+                  fill="none" stroke="#D3D1C7" stroke-width="1.5" stroke-dasharray="5,3"/>
+                <!-- Spaced repetition curve -->
+                <path d="M10,14 C25,15 45,18 75,28 C105,38 120,32 150,24 C175,18 210,14 295,10"
+                  fill="none" stroke="#1D9E75" stroke-width="2"/>
+                <!-- Review points -->
+                <circle cx="75" cy="28" r="4" fill="#EF9F27"/>
+                <circle cx="150" cy="24" r="4" fill="#EF9F27"/>
+                <text x="78" y="25" font-size="8" fill="#BA7517">review</text>
+                <text x="153" y="21" font-size="8" fill="#BA7517">review</text>
+              </svg>
+            </div>
+
+            <div class="formula-box">
+              <span class="formula-label">Retention formula</span>
+              <span class="formula">R(t) = e<sup>−λt/s</sup></span>
+              <span class="formula-vars">λ = forgetting rate &nbsp;·&nbsp; s = memory strength</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
