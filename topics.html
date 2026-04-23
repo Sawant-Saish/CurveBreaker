@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Topics — CurveBreaker</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="logo-icon">CB</div>
+      <div>
+        <div class="logo-text">CurveBreaker</div>
+        <div class="logo-sub">beat the forgetting curve</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav-item"><span class="nav-dot teal"></span> Dashboard</a>
+      <a href="study.html" class="nav-item"><span class="nav-dot purple"></span> Study Session</a>
+      <a href="due.html" class="nav-item"><span class="nav-dot amber"></span> Due Today</a>
+      <a href="progress.html" class="nav-item"><span class="nav-dot coral"></span> Progress</a>
+      <a href="topics.html" class="nav-item active"><span class="nav-dot blue"></span> Topics</a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-row">
+        <div class="avatar">S</div>
+        <div><div class="user-name">Saish</div><div class="user-streak">🔥 14 day streak</div></div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="page-header" style="display:flex; justify-content:space-between; align-items:flex-end;">
+      <div>
+        <div class="page-title">Topics</div>
+        <div class="page-sub">Manage your study topics</div>
+      </div>
+      <button class="btn btn-primary" onclick="document.getElementById('add-modal').style.display='flex'">+ Add Topic</button>
+    </div>
+
+    <div class="topics-grid">
+
+      <div class="topic-card">
+        <div class="topic-card-header" style="background: #EEEDFE;">
+          <span class="topic-icon" style="color:#534AB7;">⚙</span>
+        </div>
+        <div class="topic-card-body">
+          <div class="topic-name">ARM Architecture</div>
+          <div class="topic-stats-row">
+            <span class="topic-stat">42 cards</span>
+            <span class="topic-stat">18 mastered</span>
+          </div>
+          <div class="ret-bar-bg" style="margin: 8px 0;">
+            <div class="ret-bar-fill" style="width:81%;background:#1D9E75;"></div>
+          </div>
+          <div style="font-size:11px;color:#888;">81% avg retention</div>
+          <div class="topic-actions">
+            <a href="study.html" class="btn btn-primary" style="font-size:11px;padding:6px 12px;">Study →</a>
+            <button class="btn" style="font-size:11px;padding:6px 12px;">Edit</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="topic-card">
+        <div class="topic-card-header" style="background: #E1F5EE;">
+          <span class="topic-icon" style="color:#0F6E56;">🧬</span>
+        </div>
+        <div class="topic-card-body">
+          <div class="topic-name">Biology for Engineers</div>
+          <div class="topic-stats-row">
+            <span class="topic-stat">38 cards</span>
+            <span class="topic-stat">14 mastered</span>
+          </div>
+          <div class="ret-bar-bg" style="margin: 8px 0;">
+            <div class="ret-bar-fill" style="width:67%;background:#EF9F27;"></div>
+          </div>
+          <div style="font-size:11px;color:#888;">67% avg retention</div>
+          <div class="topic-actions">
+            <a href="study.html" class="btn btn-primary" style="font-size:11px;padding:6px 12px;">Study →</a>
+            <button class="btn" style="font-size:11px;padding:6px 12px;">Edit</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="topic-card">
+        <div class="topic-card-header" style="background: #FAECE7;">
+          <span class="topic-icon" style="color:#993C1D;">⚗</span>
+        </div>
+        <div class="topic-card-body">
+          <div class="topic-name">Biochemistry</div>
+          <div class="topic-stats-row">
+            <span class="topic-stat">31 cards</span>
+            <span class="topic-stat">8 mastered</span>
+          </div>
+          <div class="ret-bar-bg" style="margin: 8px 0;">
+            <div class="ret-bar-fill" style="width:54%;background:#D85A30;"></div>
+          </div>
+          <div style="font-size:11px;color:#888;">54% avg retention</div>
+          <div class="topic-actions">
+            <a href="study.html" class="btn btn-primary" style="font-size:11px;padding:6px 12px;">Study →</a>
+            <button class="btn" style="font-size:11px;padding:6px 12px;">Edit</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="topic-card">
+        <div class="topic-card-header" style="background: #E6F1FB;">
+          <span class="topic-icon" style="color:#185FA5;">💉</span>
+        </div>
+        <div class="topic-card-body">
+          <div class="topic-name">mRNA Vaccines</div>
+          <div class="topic-stats-row">
+            <span class="topic-stat">24 cards</span>
+            <span class="topic-stat">12 mastered</span>
+          </div>
+          <div class="ret-bar-bg" style="margin: 8px 0;">
+            <div class="ret-bar-fill" style="width:72%;background:#EF9F27;"></div>
+          </div>
+          <div style="font-size:11px;color:#888;">72% avg retention</div>
+          <div class="topic-actions">
+            <a href="study.html" class="btn btn-primary" style="font-size:11px;padding:6px 12px;">Study →</a>
+            <button class="btn" style="font-size:11px;padding:6px 12px;">Edit</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="topic-card">
+        <div class="topic-card-header" style="background: #EAF3DE;">
+          <span class="topic-icon" style="color:#3B6D11;">📡</span>
+        </div>
+        <div class="topic-card-body">
+          <div class="topic-name">Biosensors</div>
+          <div class="topic-stats-row">
+            <span class="topic-stat">19 cards</span>
+            <span class="topic-stat">6 mastered</span>
+          </div>
+          <div class="ret-bar-bg" style="margin: 8px 0;">
+            <div class="ret-bar-fill" style="width:45%;background:#D85A30;"></div>
+          </div>
+          <div style="font-size:11px;color:#888;">45% avg retention</div>
+          <div class="topic-actions">
+            <a href="study.html" class="btn btn-primary" style="font-size:11px;padding:6px 12px;">Study →</a>
+            <button class="btn" style="font-size:11px;padding:6px 12px;">Edit</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Add new topic placeholder -->
+      <div class="topic-card add-card" onclick="document.getElementById('add-modal').style.display='flex'">
+        <div class="add-card-inner">
+          <div class="add-icon">+</div>
+          <div style="font-size:13px;color:#888;margin-top:8px;">Add new topic</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add Topic Modal -->
+    <div id="add-modal" class="modal-overlay" style="display:none;">
+      <div class="modal-box">
+        <div class="card-title">Add New Topic</div>
+        <div style="margin-bottom: 12px;">
+          <div class="session-label">Topic name</div>
+          <input type="text" class="session-input" style="min-height:auto;padding:10px 12px;" placeholder="e.g. Data Structures" />
+        </div>
+        <div style="margin-bottom: 16px;">
+          <div class="session-label">Description (optional)</div>
+          <input type="text" class="session-input" style="min-height:auto;padding:10px 12px;" placeholder="What will you study?" />
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" onclick="document.getElementById('add-modal').style.display='none'">Add Topic</button>
+          <button class="btn" onclick="document.getElementById('add-modal').style.display='none'">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>

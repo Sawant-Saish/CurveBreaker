@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Session — CurveBreaker</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="logo-icon">CB</div>
+      <div>
+        <div class="logo-text">CurveBreaker</div>
+        <div class="logo-sub">beat the forgetting curve</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav-item"><span class="nav-dot teal"></span> Dashboard</a>
+      <a href="study.html" class="nav-item active"><span class="nav-dot purple"></span> Study Session</a>
+      <a href="due.html" class="nav-item"><span class="nav-dot amber"></span> Due Today</a>
+      <a href="progress.html" class="nav-item"><span class="nav-dot coral"></span> Progress</a>
+      <a href="topics.html" class="nav-item"><span class="nav-dot blue"></span> Topics</a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-row">
+        <div class="avatar">S</div>
+        <div>
+          <div class="user-name">Saish</div>
+          <div class="user-streak">🔥 14 day streak</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="page-header">
+      <div class="page-title">Study Session</div>
+      <div class="page-sub">Feynman technique — explain it to understand it</div>
+    </div>
+
+    <!-- Topic selector -->
+    <div class="card" style="margin-bottom: 16px;">
+      <div class="card-title">Select Topic</div>
+      <div class="topic-chips" id="topic-chips">
+        <button class="chip active" data-topic="arm">ARM Architecture</button>
+        <button class="chip" data-topic="bio">Biology for Engineers</button>
+        <button class="chip" data-topic="biochem">Biochemistry</button>
+        <button class="chip" data-topic="mrna">mRNA Vaccines</button>
+        <button class="chip" data-topic="biosensor">Biosensors</button>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <!-- Question card -->
+      <div class="card">
+        <div class="card-title">Question</div>
+        <div class="session-prompt" id="question-text">
+          Explain in your own words: what happens during the <strong>decode stage</strong> of the ARM pipeline, and why is it important for instruction execution?
+        </div>
+        <div style="margin-top: 12px; display: flex; gap: 8px;">
+          <span class="tag tag-purple">Active Recall</span>
+          <span class="tag tag-teal">Feynman</span>
+          <span class="tag tag-amber">Spaced Rep</span>
+        </div>
+
+        <div style="margin-top: 20px;">
+          <div class="card-subtitle">Hint (if stuck)</div>
+          <div class="hint-box" id="hint-box" style="display:none;">
+            Think about: what does a processor need to know before it can execute an instruction? What information is encoded in the instruction bits?
+          </div>
+          <button class="btn" id="hint-btn" onclick="toggleHint()">Show hint</button>
+        </div>
+      </div>
+
+      <!-- Answer card -->
+      <div class="card">
+        <div class="card-title">Your Explanation</div>
+        <div class="session-label">Write as if explaining to a beginner</div>
+        <textarea class="session-input" id="answer-input" placeholder="The decode stage is responsible for..." style="min-height: 140px;"></textarea>
+
+        <div class="btn-row" style="margin-top: 12px;">
+          <button class="btn btn-voice" id="voice-btn">🎙 Record Voice</button>
+          <button class="btn btn-primary" id="submit-btn" onclick="submitAnswer()">Analyse with AI →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- AI Feedback -->
+    <div class="card" id="feedback-card" style="display:none; margin-top: 0;">
+      <div class="card-title">AI Analysis</div>
+      <div id="feedback-content" class="feedback-content"></div>
+
+      <div class="score-row" id="score-row" style="display:none;">
+        <div class="score-item">
+          <div class="score-label">Understanding</div>
+          <div class="score-bar-bg"><div class="score-bar-fill" id="score-understanding"></div></div>
+          <div class="score-value" id="score-understanding-val"></div>
+        </div>
+        <div class="score-item">
+          <div class="score-label">Clarity</div>
+          <div class="score-bar-bg"><div class="score-bar-fill" id="score-clarity"></div></div>
+          <div class="score-value" id="score-clarity-val"></div>
+        </div>
+        <div class="score-item">
+          <div class="score-label">Completeness</div>
+          <div class="score-bar-bg"><div class="score-bar-fill" id="score-completeness"></div></div>
+          <div class="score-value" id="score-completeness-val"></div>
+        </div>
+      </div>
+
+      <div class="btn-row" style="margin-top: 16px; display:none;" id="next-row">
+        <button class="btn btn-primary" onclick="nextQuestion()">Next question →</button>
+        <button class="btn" onclick="window.location.href='index.html'">Back to dashboard</button>
+      </div>
+    </div>
+
+    <!-- Session progress -->
+    <div class="card" style="margin-top: 0;">
+      <div class="card-title">Session Progress</div>
+      <div class="session-progress-row">
+        <div class="prog-item done">1</div>
+        <div class="prog-line"></div>
+        <div class="prog-item done">2</div>
+        <div class="prog-line"></div>
+        <div class="prog-item active">3</div>
+        <div class="prog-line"></div>
+        <div class="prog-item">4</div>
+        <div class="prog-line"></div>
+        <div class="prog-item">5</div>
+      </div>
+      <div style="font-size: 12px; color: #888; margin-top: 8px;">Question 3 of 5 · ARM Architecture</div>
+    </div>
+  </main>
+</div>
+
+<script src="js/study.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Due Today — CurveBreaker</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="logo-icon">CB</div>
+      <div>
+        <div class="logo-text">CurveBreaker</div>
+        <div class="logo-sub">beat the forgetting curve</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav-item"><span class="nav-dot teal"></span> Dashboard</a>
+      <a href="study.html" class="nav-item"><span class="nav-dot purple"></span> Study Session</a>
+      <a href="due.html" class="nav-item active"><span class="nav-dot amber"></span> Due Today</a>
+      <a href="progress.html" class="nav-item"><span class="nav-dot coral"></span> Progress</a>
+      <a href="topics.html" class="nav-item"><span class="nav-dot blue"></span> Topics</a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-row">
+        <div class="avatar">S</div>
+        <div><div class="user-name">Saish</div><div class="user-streak">🔥 14 day streak</div></div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="page-header">
+      <div class="page-title">Due Today</div>
+      <div class="page-sub">6 cards scheduled for review — 3 overdue</div>
+    </div>
+
+    <div class="filter-row">
+      <button class="chip active">All (6)</button>
+      <button class="chip">Overdue (3)</button>
+      <button class="chip">Due now (2)</button>
+      <button class="chip">Later today (1)</button>
+    </div>
+
+    <div class="due-list">
+      <div class="due-card overdue">
+        <div class="due-card-left">
+          <span class="due-badge badge-now">Overdue</span>
+          <div class="due-card-topic">ARM pipeline stages</div>
+          <div class="due-card-meta">ARM Architecture · Last reviewed 4 days ago</div>
+        </div>
+        <div class="due-card-right">
+          <div class="ret-ring" style="--r:41;--c:#D85A30;">
+            <span>41%</span>
+          </div>
+          <a href="study.html" class="btn btn-primary" style="margin-top: 10px; font-size: 11px; padding: 6px 12px;">Review →</a>
+        </div>
+      </div>
+
+      <div class="due-card overdue">
+        <div class="due-card-left">
+          <span class="due-badge badge-now">Overdue</span>
+          <div class="due-card-topic">Enzyme active site mechanism</div>
+          <div class="due-card-meta">Biochemistry · Last reviewed 5 days ago</div>
+        </div>
+        <div class="due-card-right">
+          <div class="ret-ring" style="--r:38;--c:#D85A30;"><span>38%</span></div>
+          <a href="study.html" class="btn btn-primary" style="margin-top: 10px; font-size: 11px; padding: 6px 12px;">Review →</a>
+        </div>
+      </div>
+
+      <div class="due-card overdue">
+        <div class="due-card-left">
+          <span class="due-badge badge-now">Overdue</span>
+          <div class="due-card-topic">Cell membrane transport types</div>
+          <div class="due-card-meta">Biology for Engineers · Last reviewed 3 days ago</div>
+        </div>
+        <div class="due-card-right">
+          <div class="ret-ring" style="--r:47;--c:#D85A30;"><span>47%</span></div>
+          <a href="study.html" class="btn btn-primary" style="margin-top: 10px; font-size: 11px; padding: 6px 12px;">Review →</a>
+        </div>
+      </div>
+
+      <div class="due-card">
+        <div class="due-card-left">
+          <span class="due-badge badge-soon">Due now</span>
+          <div class="due-card-topic">mRNA vaccine mechanism</div>
+          <div class="due-card-meta">mRNA Vaccines · Last reviewed 2 days ago</div>
+        </div>
+        <div class="due-card-right">
+          <div class="ret-ring" style="--r:55;--c:#EF9F27;"><span>55%</span></div>
+          <a href="study.html" class="btn btn-primary" style="margin-top: 10px; font-size: 11px; padding: 6px 12px;">Review →</a>
+        </div>
+      </div>
+
+      <div class="due-card">
+        <div class="due-card-left">
+          <span class="due-badge badge-soon">2h</span>
+          <div class="due-card-topic">Load-store architecture principles</div>
+          <div class="due-card-meta">ARM Architecture · Last reviewed 2 days ago</div>
+        </div>
+        <div class="due-card-right">
+          <div class="ret-ring" style="--r:62;--c:#EF9F27;"><span>62%</span></div>
+          <a href="study.html" class="btn btn-primary" style="margin-top: 10px; font-size: 11px; padding: 6px 12px;">Review →</a>
+        </div>
+      </div>
+
+      <div class="due-card">
+        <div class="due-card-left">
+          <span class="due-badge badge-ok">4h</span>
+          <div class="due-card-topic">Biosensor types and applications</div>
+          <div class="due-card-meta">Biosensors · Last reviewed 1 day ago</div>
+        </div>
+        <div class="due-card-right">
+          <div class="ret-ring" style="--r:78;--c:#1D9E75;"><span>78%</span></div>
+          <a href="study.html" class="btn btn-primary" style="margin-top: 10px; font-size: 11px; padding: 6px 12px;">Review →</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top: 16px; text-align: center;">
+      <a href="study.html" class="btn btn-primary" style="padding: 12px 28px; font-size: 14px;">Start review session (6 cards) →</a>
+    </div>
+  </main>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>

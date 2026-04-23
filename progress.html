@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Progress — CurveBreaker</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="logo-icon">CB</div>
+      <div>
+        <div class="logo-text">CurveBreaker</div>
+        <div class="logo-sub">beat the forgetting curve</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav-item"><span class="nav-dot teal"></span> Dashboard</a>
+      <a href="study.html" class="nav-item"><span class="nav-dot purple"></span> Study Session</a>
+      <a href="due.html" class="nav-item"><span class="nav-dot amber"></span> Due Today</a>
+      <a href="progress.html" class="nav-item active"><span class="nav-dot coral"></span> Progress</a>
+      <a href="topics.html" class="nav-item"><span class="nav-dot blue"></span> Topics</a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-row">
+        <div class="avatar">S</div>
+        <div><div class="user-name">Saish</div><div class="user-streak">🔥 14 day streak</div></div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="page-header">
+      <div class="page-title">Progress</div>
+      <div class="page-sub">Your learning journey over time</div>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-label">Total Cards</div>
+        <div class="stat-value">248</div>
+        <div class="stat-delta up">All time</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Current Streak</div>
+        <div class="stat-value">14</div>
+        <div class="stat-delta up">days in a row</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Best Streak</div>
+        <div class="stat-value">21</div>
+        <div class="stat-delta">days</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Mastered</div>
+        <div class="stat-value">62</div>
+        <div class="stat-delta up">R &gt; 90%</div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Study Activity Heatmap</div>
+        <div style="font-size: 11px; color: #888; margin-bottom: 10px;">Last 10 weeks</div>
+        <div class="heatmap-row" id="heatmap-large"></div>
+        <div class="heatmap-legend">
+          <span style="font-size:11px;color:#888;">Less</span>
+          <div class="hm-cell"></div>
+          <div class="hm-cell hm-1"></div>
+          <div class="hm-cell hm-2"></div>
+          <div class="hm-cell hm-3"></div>
+          <div class="hm-cell hm-4"></div>
+          <span style="font-size:11px;color:#888;">More</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Retention Over Time</div>
+        <svg width="100%" height="160" viewBox="0 0 280 140" xmlns="http://www.w3.org/2000/svg">
+          <!-- Grid lines -->
+          <line x1="30" y1="10" x2="280" y2="10" stroke="#eee" stroke-width="0.5"/>
+          <line x1="30" y1="40" x2="280" y2="40" stroke="#eee" stroke-width="0.5"/>
+          <line x1="30" y1="70" x2="280" y2="70" stroke="#eee" stroke-width="0.5"/>
+          <line x1="30" y1="100" x2="280" y2="100" stroke="#eee" stroke-width="0.5"/>
+          <line x1="30" y1="130" x2="280" y2="130" stroke="#eee" stroke-width="0.5"/>
+          <!-- Y labels -->
+          <text x="24" y="13" font-size="9" fill="#aaa" text-anchor="end">100%</text>
+          <text x="24" y="43" font-size="9" fill="#aaa" text-anchor="end">75%</text>
+          <text x="24" y="73" font-size="9" fill="#aaa" text-anchor="end">50%</text>
+          <text x="24" y="103" font-size="9" fill="#aaa" text-anchor="end">25%</text>
+          <!-- Retention line (teal) -->
+          <polyline points="30,110 65,95 100,80 135,70 170,62 205,54 240,48 275,42"
+            fill="none" stroke="#1D9E75" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="30" cy="110" r="3" fill="#1D9E75"/>
+          <circle cx="65" cy="95" r="3" fill="#1D9E75"/>
+          <circle cx="100" cy="80" r="3" fill="#1D9E75"/>
+          <circle cx="135" cy="70" r="3" fill="#1D9E75"/>
+          <circle cx="170" cy="62" r="3" fill="#1D9E75"/>
+          <circle cx="205" cy="54" r="3" fill="#1D9E75"/>
+          <circle cx="240" cy="48" r="3" fill="#1D9E75"/>
+          <circle cx="275" cy="42" r="3" fill="#1D9E75"/>
+          <!-- X labels -->
+          <text x="30" y="142" font-size="9" fill="#aaa" text-anchor="middle">W1</text>
+          <text x="100" y="142" font-size="9" fill="#aaa" text-anchor="middle">W3</text>
+          <text x="170" y="142" font-size="9" fill="#aaa" text-anchor="middle">W5</text>
+          <text x="240" y="142" font-size="9" fill="#aaa" text-anchor="middle">W7</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Topic Mastery Breakdown</div>
+      <table class="mastery-table">
+        <thead>
+          <tr>
+            <th>Topic</th>
+            <th>Cards</th>
+            <th>Mastered</th>
+            <th>Avg Retention</th>
+            <th>Next due</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ARM Architecture</td>
+            <td>42</td>
+            <td>18</td>
+            <td><span class="ret-pill green">81%</span></td>
+            <td>Today</td>
+            <td><a href="study.html" class="btn" style="padding:4px 10px;font-size:11px;">Review</a></td>
+          </tr>
+          <tr>
+            <td>Biology for Engineers</td>
+            <td>38</td>
+            <td>14</td>
+            <td><span class="ret-pill amber">67%</span></td>
+            <td>Today</td>
+            <td><a href="study.html" class="btn" style="padding:4px 10px;font-size:11px;">Review</a></td>
+          </tr>
+          <tr>
+            <td>Biochemistry</td>
+            <td>31</td>
+            <td>8</td>
+            <td><span class="ret-pill red">54%</span></td>
+            <td>Today</td>
+            <td><a href="study.html" class="btn" style="padding:4px 10px;font-size:11px;">Review</a></td>
+          </tr>
+          <tr>
+            <td>mRNA Vaccines</td>
+            <td>24</td>
+            <td>12</td>
+            <td><span class="ret-pill amber">72%</span></td>
+            <td>Tomorrow</td>
+            <td><a href="study.html" class="btn" style="padding:4px 10px;font-size:11px;">Review</a></td>
+          </tr>
+          <tr>
+            <td>Biosensors</td>
+            <td>19</td>
+            <td>6</td>
+            <td><span class="ret-pill red">45%</span></td>
+            <td>In 3h</td>
+            <td><a href="study.html" class="btn" style="padding:4px 10px;font-size:11px;">Review</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
